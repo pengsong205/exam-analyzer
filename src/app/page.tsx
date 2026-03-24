@@ -229,7 +229,7 @@ export default function Home() {
         <div className="results">
           <div className="card">
             <h3 style={{ marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <PieChart size={20} /> 失分原因分布
+              📊 失分原因分布
             </h3>
             <div className="chart-container">
               <ResponsiveContainer width="100%" height="100%">
@@ -257,7 +257,7 @@ export default function Home() {
 
           <div className="card">
             <h3 style={{ marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <TrendingUp size={20} /> 薄弱知识点
+              📈 薄弱知识点
             </h3>
             <div className="chart-container">
               <ResponsiveContainer width="100%" height="100%">
@@ -296,7 +296,7 @@ export default function Home() {
 
           <div className="card" style={{ gridColumn: '1 / -1' }}>
             <h3 style={{ marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <Lightbulb size={20} /> 针对性提分建议
+              💡 针对性提分建议
             </h3>
             {result.suggestions.map((suggestion, idx) => (
               <div key={idx} className="suggestion-item">
